@@ -10,23 +10,85 @@
         "collapsed": "./icons/folder.svg",
         "expanded": "./icons/folder-open.svg"
       },
+      "named_directory_icons": {
+        ".git": {
+          "collapsed": "./icons/folder-git-closed.svg",
+          "expanded": "./icons/folder-git-open.svg"
+        },
+        ".config": {
+          "collapsed": "./icons/folder-config-closed.svg",
+          "expanded": "./icons/folder-config-open.svg"
+        },
+        "__pycache__": {
+          "collapsed": "./icons/folder-python-closed.svg",
+          "expanded": "./icons/folder-python-open.svg"
+        },
+        ".venv": {
+          "collapsed": "./icons/folder-python-closed.svg",
+          "expanded": "./icons/folder-python-open.svg"
+        },
+        ".vscode": {
+          "collapsed": "./icons/folder-vscode-closed.svg",
+          "expanded": "./icons/folder-vscode-open.svg"
+        },
+        ".cursor": {
+          "collapsed": "./icons/folder-vscode-closed.svg",
+          "expanded": "./icons/folder-vscode-open.svg"
+        },
+        ".idea": {
+          "collapsed": "./icons/folder-vscode-closed.svg",
+          "expanded": "./icons/folder-vscode-open.svg"
+        },
+        ".claude": {
+          "collapsed": "./icons/folder-claude-closed.svg",
+          "expanded": "./icons/folder-claude-open.svg"
+        },
+        ".opencode": {
+          "collapsed": "./icons/folder-claude-closed.svg",
+          "expanded": "./icons/folder-claude-open.svg"
+        },
+      },
       "file_stems": {
   "README": "readme",
   "README.md": "readme",
   "Dockerfile": "dockerfile",
+  "docker-compose.yml": "dockerfile",
+  "docker-compose.yaml": "dockerfile",
   "LICENSE": "license",
-  "package.json": "package"
+  "LICENSE.txt": "license",
+  "package.json": "package",
+  "config.json": "config-json",
+  "config.jsonc": "config-json",
+  "config.json5": "config-json",
+  "config.hjson": "config-json",
+  "config.yml": "config-yaml",
+  "config.yaml": "config-yaml",
+  "config.toml": "config-toml",
+  "config.lua": "config-lua",
+  "pyproject.toml": "uv",
+  "AGENTS.md": "agents",
+  "cargo.toml": "cargo",
+  "cargo.lock": "cargo-lock",
+  "todo.txt": "todo",
+  "todo.md": "todo",
+  "tasks.md": "todo",
+  "tasks.txt": "todo",
+  "checklist.md": "todo"
 },
       "file_suffixes": {
+        "astro": "astro",
         "py": "python",
+        "pyc": "python",
+        "python-version": "python",
         "js": "js",
-        "jsx": "js",
+        "jsx": "jsx",
         "mjs": "js",
         "lua": "lua",
         "html": "html",
         "htm": "html",
         "css": "css",
         "scss": "css",
+        "less": "css",
         "java": "java",
         "rs": "rust",
         "json": "json",
@@ -37,6 +99,7 @@
         "dart": "dart",
         "md": "md",
         "markdown": "md",
+        "mdx": "mdx",
         "pdf": "pdf",
         "go": "go",
         "txt": "txt",
@@ -84,11 +147,10 @@
         "gvy": "dart",
         "gy": "dart",
         "xhtml": "html",
-        "mdx": "md",
         "mmd": "mermaid",
         "mermaid": "mermaid",
         "ts": "typescript",
-        "tsx": "typescript",
+        "tsx": "tsx",
         "mp4": "vlc",
         "webm": "vlc",
         "mkv": "vlc",
@@ -120,12 +182,19 @@
         "fishrc": "bash",
         "command": "bash",
         "command.txt": "bash",
-        "batch": "bash",
-        "bat": "bash",
-        "gitignore": "git",
+        "batch": "bat",
+        "bat": "bat",
+        "gitignore": "gitignore",
         "gitattributes": "git",
         "gitmodules": "git",
-        "pkg": "package"
+        "pkg": "package",
+        "love": "love2d",
+        "love2d": "love2d",
+        "jar": "java",
+        "swift": "swift",
+        "xcodeproj": "swift",
+        "todo": "todo",
+        "org": "todo"
       },
       "file_icons": {
         "python": { "path": "./icons/python.svg" },
@@ -162,7 +231,24 @@
         "readme": { "path": "./icons/readme.svg" },
         "license": { "path": "./icons/license.svg" },
         "dockerfile": { "path": "./icons/docker.svg" },
-        "package": { "path": "./icons/package.svg" }
+        "package": { "path": "./icons/package.svg" },
+        "love2d": { "path": "./icons/love.svg" },
+        "bat": { "path": "./icons/bat.svg" },
+        "jsx": { "path": "./icons/jsx.svg" },
+        "tsx": { "path": "./icons/tsx.svg" },
+        "mdx": { "path": "./icons/mdx.svg" },
+        "config-json": {"path": "./icons/config-json.svg"},
+        "config-yaml": {"path": "./icons/config-yaml.svg"},
+        "config-toml": {"path": "./icons/config-toml.svg"},
+        "config-lua":  {"path":  "./icons/config-lua.svg"},
+        "gitignore": {"path": "./icons/gitignore.svg"},
+        "uv": {"path": "./icons/uv.svg"},
+        "astro": {"path": "./icons/astro-the-goat.svg"},
+        "agents": {"path": "./icons/agents-md.svg"},
+        "swift": {"path": "./icons/swift.svg"},
+        "cargo": {"path": "./icons/cargo-toml.svg"},
+        "cargo-lock": {"path": "./icons/cargo-lock.svg"},
+        "todo": {"path": "./icons/todo-txt.svg"}
       }
     }
   ]

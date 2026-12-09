@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-60,-511.500215)">
+        <g id="folder-claude-closed" transform="matrix(3.125,0,0,3.125,60,511.500215)">
+            <rect x="0" y="0" width="16" height="16" style="fill:none;"/>
+            <clipPath id="_clip1">
+                <rect x="0" y="0" width="16" height="16"/>
+            </clipPath>
+            <g clip-path="url(#_clip1)">
+                <g>
+                    <g transform="matrix(0.32,0,0,0.32,-19.2,-163.680069)">
+                        <clipPath id="_clip2">
+                            <path d="M68,547.846L68,525.775C68,525.304 68.187,524.853 68.52,524.52C68.853,524.187 69.304,524 69.775,524L81.225,524C81.696,524 82.147,524.187 82.48,524.52C82.813,524.853 83,525.304 83,525.775L83,530L97.846,530C99.213,530 100.524,530.543 101.49,531.51C102.457,532.476 103,533.787 103,535.154L103,547.846C103,549.213 102.457,550.524 101.49,551.49C100.524,552.457 99.213,553 97.846,553L73.154,553C71.787,553 70.476,552.457 69.51,551.49C68.543,550.524 68,549.213 68,547.846Z"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip2)">
+                            <g transform="matrix(1,-0,-0,1,60,511.500215)">
+                                <use xlink:href="#_Image3" x="8" y="12.5" width="35px" height="29px"/>
+                            </g>
+                        </g>
+                    </g>
+                    <g transform="matrix(0.32,0,0,0.32,-19.2,-163.680069)">
+                        <clipPath id="_clip4">
+                            <path d="M99.74,528C100.87,528 101.953,528.449 102.752,529.248C103.551,530.047 104,531.13 104,532.26C104,536.859 104,544.141 104,548.74C104,549.87 103.551,550.953 102.752,551.752C101.953,552.551 100.87,553 99.74,553C92.428,553 77.572,553 70.26,553C69.13,553 68.047,552.551 67.248,551.752C66.449,550.953 66,549.87 66,548.74C66,544.141 66,536.859 66,532.26C66,531.13 66.449,530.047 67.248,529.248C68.047,528.449 69.13,528 70.26,528C77.572,528 92.428,528 99.74,528Z"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip4)">
+                            <g transform="matrix(1,-0,-0,1,60,511.500215)">
+                                <use xlink:href="#_Image5" x="6" y="16.5" width="38px" height="25px"/>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g transform="matrix(0.441721,0,0,0.441721,-32.470493,-231.787315)">
+                    <clipPath id="_clip6">
+                        <path d="M91,543C91,543 93.821,541.113 97,546C97,546 97.245,540.705 99,541C100.755,541.295 101.033,543.744 101,545C100.967,546.256 102.488,541.289 105,542C107.512,542.711 102,548 102,548C102,548 108.464,546.384 109,550C109.536,553.616 101,551 101,551C101,551 107.52,553.76 106,557C104.48,560.24 101,554 101,554C101,554 101.198,559.957 99,559C96.802,558.043 97,555 97,555C97,555 92.918,561.397 90,559C87.082,556.603 92.598,552.561 94,552C95.402,551.439 88.255,552.532 88,550C87.745,547.468 94,548 94,548C94,548 89.04,545.458 91,543Z"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip6)">
+                        <g transform="matrix(0.72444,-0,-0,0.72444,73.50912,524.73738)">
+                            <use xlink:href="#_Image7" x="19.992" y="22.432" width="30px" height="26px"/>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <image id="_Image3" width="35px" height="29px" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAdACMDAREAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAgMAAQj/xAArEAACAQMDAQcEAwAAAAAAAAABAhEDEiEAMUFRBBMUIjJhcSOBocFikfD/xAAYAQEBAQEBAAAAAAAAAAAAAAABAAIGCP/EACERAAICAgIBBQAAAAAAAAAAAAABESESMQJBAzJRYXHB/9oADAMBAAIRAxEAPwDz2ahVEdg4NRppk+WBIlifcc/yPB1633ro5dIK3io9JytWq0EIF9RkFcCOpmegOdL9+iozMtSVuYKtxxkXDknOcH7fOtIIgZNB0N8tixZb0rB2A35/GRvoa5dEmbxvaaf02akpXFqsQB7DzaF4+LsfohRFWnVmLRJYFsFBEtiJEfEYx7sqBdielTpsUdCbPOblgAbT5eR0zzyCNWUlZxqdVUKXLSamss7q0qCMjbi78++rJRKJbL03NN4Ls3kBV1bKsyyMRJ3b5B0eozAB2utTlKIpPTkkM5QHJnY6sE9/owif0lplKi0kNwKlGJKxwYnqd+h41pOyEsmpg3illICkAADfbjnqSeckUUlUV7FpGnUtsIZYhvQYG3zkRud9ZcbDsnUPeU7FOWClmaDkMdhOf6j9aiyTiynjaiYpt3a72hQwzmZjneONtC8XF2yYE+vUqhlRQZViogmIBIPE/wC50xSKYB2kHwiVbvL3jqRuZUEzJ5MdPmdCdwaSF2ns6UVFwFS1EYyN5z+89dKeRlNhFtar3ZW1kZluXyzg5IEbQPvnVHyKo72ijTWrm4yA2y4kAx6ffWuMtBlB/9k="/>
+        <image id="_Image5" width="38px" height="25px" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAZACYDAREAAhEBAxEB/8QAGgAAAwEAAwAAAAAAAAAAAAAAAQIDAAQFBv/EADIQAAIBAgQCBwYHAAAAAAAAAAECEQMhABIxQRMiBDJRYXOBsTRCcXSRsgUjYnLC4fD/xAAZAQEBAQEBAQAAAAAAAAAAAAABAAIDBwj/xAAlEQACAgEDAwQDAAAAAAAAAAAAAREhMQJBcQMyURJCgZHB0fD/2gAMAwEAAhEDEQA/APItUYM1Ny61mUKGUkABbHvB1kzF4+P0KlPB4q4iUZuUKtFKc0gPcs2hA7NRPlNtMajyZndsxLBmMlSqgtNSZNyTO8mNr+WJInBSm/GL8Fi2YkKCtjJIG8axfvwYVg9MOwVadNqrIvCOWJ4qsJ1Hu6RAEYLikKe7YjU2rMRlBeCRmqQYA7BvYSDPrhVWMwO7yiHI6EHlpgHmSerpEXi1jDTtB6bgk4DSRCqksDlJY8ohpC/pnu3O57DXkG9g5CSKdRFXLVczwwkSOWw/aJ/qcCq0TckyRX6PTr1y1RGHIATY3zXEd3+nGlbhC50OEEg5UbPRDNIZnMlWETuZsAN9NpxBQpEJmqk0wkiSAhP02js+kSSzQ70Ysr06n5bQzcwdrSR3i2gjt9aAVD1WqFalQKW5uIaIZpvPwk6nyOMqFCJKxQoLcyBbQSTa1okSDofI+Q0n4B4yJ0Xr9H8FPXFszXU35Zd+p0/5UfccY1ZRaPbz+itD2On8xU9RiXc+DGrP94OuPUp+E38sdTos/JyPxr2RPGb7VxjTn6/IdHuP/9k="/>
+        <image id="_Image7" width="30px" height="26px" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAaAB4DAREAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAQIDBAX/xAAqEAACAgEDAgUDBQAAAAAAAAABAgMRIQASMRNRBCIyYaFBkbFCYnHR8P/EABgBAQADAQAAAAAAAAAAAAAAAAEAAgMH/8QAJBEAAgICAQEJAAAAAAAAAAAAAAECESExQXESIjJRYYGx0fD/2gAMAwEAAhEDEQA/AOsu96YHzKvl8xAyRurHA+fc64LSO9XToVo44XlLLIHEavuZwaN8AEfSm9vzp4RE3JlJQzno7QWjITqVe2lJ449Px76PVkTSyiPiSIRvR5N5CgsibiRmhyCP7vGmNN09Dl8FE2xuCTGpXlQpWmxxzWB+OdVeR2gox2VEpcqjKW6RGST2As8f7OllepON43LtFL1OpQehd9hWa4Jx2+0aklTRblD4jYSpLKjUVZzGU39s2PoOPfUeqBd500gQQgPap5GG074yaBuzYsAfzYrtzpuwlLAU87HawSReCGBtsgixdiqOT29tVeBFlbaxRo1QWeckZuwKxz899QYoS5tp2RRzIW4AB4wCATVVpxyxpGedmHhvHOGIbqsLBzQaIDW8Un2en2Z3lfvMrMzRtCYyUIaOtpr9QH4J1hDN+/watXsIZi9FiQZAMn92gWino8QWTyn02MYCpQ+T99L8KKpW3Z//2Q=="/>
+    </defs>
+</svg>

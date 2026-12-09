@@ -19,3 +19,6 @@ target/
 # MacOS system files
 .DS_Store
 _MACOSX/
+
+# test folder
+test/

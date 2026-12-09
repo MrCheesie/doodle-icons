@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-116.296471,-628.863022)">
+        <g id="todo-txt" transform="matrix(1,0,0,1,12.296471,118.020768)">
+            <rect x="104" y="510.842" width="50" height="50" style="fill:none;"/>
+            <g transform="matrix(1,0,0,1,-14.269184,-125.278127)">
+                <path d="M122,658C122,658 127.834,667.155 132,666C136.166,664.845 151.387,652.692 157,644C162.613,635.308 133,662 133,662C133,662 119.994,652.053 122,658Z" style="fill:rgb(2,144,20);"/>
+            </g>
+            <g transform="matrix(1.196025,0,0,1.196025,-38.143035,-241.593383)">
+                <path d="M122,658C122,658 127.834,667.155 132,666C136.166,664.845 151.387,652.692 157,644C162.613,635.308 133,662 133,662C133,662 119.994,652.053 122,658Z" style="fill:rgb(0,182,24);"/>
+            </g>
+        </g>
+    </g>
+</svg>
